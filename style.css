@@ -1,0 +1,13 @@
+.aviso h2 {
+        font-family: "Asset", serif;
+        line-height: 1.2;
+        text-shadow: 3px;
+    }
+
+.aviso p {
+        display: block;
+        text-align: start;
+        text-transform: uppercase;
+        font-family: "Unkempt", cursive;
+    }
+
