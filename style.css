@@ -2,6 +2,11 @@
         font-family: "Asset", serif;
         line-height: 1.2;
         text-shadow: 3px;
+        text-decoration-line: underline;
+        text-decoration-color: orange;
+        text-decoration-style: dotted;
+        text-decoration-thickness: .08cm;
+
     }
 
 .aviso p {
@@ -9,5 +14,10 @@
         text-align: start;
         text-transform: uppercase;
         font-family: "Unkempt", cursive;
+        width: 200px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
+
 
